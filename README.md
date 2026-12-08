@@ -24,6 +24,16 @@ Total: **162,967** lines of code across **41** files in the top 5 languages.
 | TypeScript | 854 | 65 | 123 | 8 |
 | Html | 698 | 7 | 6 | 5 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.5 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 2/24 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/astefanutti/decktape>
@@ -36,22 +46,22 @@ Total: **162,967** lines of code across **41** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,441 · **Forks**: 196 · **Open issues**: 243 · **Contributors**: 34
+- **Stars**: 2,442 · **Forks**: 196 · **Open issues**: 244 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 131 · **Open PRs**: 10 · **Closed issues**: 205 · **Open issues**: 38 · **Commits**: 592
+- **Releases**: 37 · **Merged PRs**: 131 · **Open PRs**: 10 · **Closed issues**: 205 · **Open issues**: 39 · **Commits**: 592
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 1 | 12 | 5 | 0 | 0 | 13 |
-| 90d | 2026-09-07 | 1 | 12 | 5 | 0 | 0 | 13 |
-| last180d | 2026-06-09 | 1 | 14 | 5 | 0 | 1 | 15 |
-| 360d | 2025-12-11 | 3 | 23 | 7 | 3 | 1 | 32 |
-| last720d | 2024-12-16 | 4 | 41 | 7 | 8 | 7 | 57 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-09 | 1 | 12 | 5 | 0 | 1 | 11 |
+| 90d | 2026-09-09 | 1 | 12 | 5 | 0 | 1 | 13 |
+| last180d | 2026-06-11 | 1 | 14 | 5 | 0 | 2 | 15 |
+| 360d | 2025-12-13 | 3 | 23 | 7 | 3 | 2 | 32 |
+| last720d | 2024-12-18 | 4 | 41 | 7 | 8 | 8 | 57 |
 
 ## Improve this data
 
@@ -62,4 +72,4 @@ Install metadata for decktape lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:28:59Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:06:29Z._

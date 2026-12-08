@@ -24,6 +24,16 @@ x install decktape
 | TypeScript | 854 | 65 | 123 | 8 |
 | Html | 698 | 7 | 6 | 5 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.5 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 2/24 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/astefanutti/decktape>
@@ -36,22 +46,22 @@ x install decktape
 
 ## 流行度
 
-- **Star**: 2,441 · **Fork**: 196 · **开放 issue**: 243 · **贡献者**: 34
+- **Star**: 2,442 · **Fork**: 196 · **开放 issue**: 244 · **贡献者**: 34
 
 ## 累计统计
 
-- **发布数**: 37 · **已合并 PR**: 131 · **开放 PR**: 10 · **已关闭 issue**: 205 · **开放 issue**: 38 · **提交数**: 592
+- **发布数**: 37 · **已合并 PR**: 131 · **开放 PR**: 10 · **已关闭 issue**: 205 · **开放 issue**: 39 · **提交数**: 592
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 1 | 12 | 5 | 0 | 0 | 13 |
-| 90d | 2026-09-07 | 1 | 12 | 5 | 0 | 0 | 13 |
-| last180d | 2026-06-09 | 1 | 14 | 5 | 0 | 1 | 15 |
-| 360d | 2025-12-11 | 3 | 23 | 7 | 3 | 1 | 32 |
-| last720d | 2024-12-16 | 4 | 41 | 7 | 8 | 7 | 57 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-09 | 1 | 12 | 5 | 0 | 1 | 11 |
+| 90d | 2026-09-09 | 1 | 12 | 5 | 0 | 1 | 13 |
+| last180d | 2026-06-11 | 1 | 14 | 5 | 0 | 2 | 15 |
+| 360d | 2025-12-13 | 3 | 23 | 7 | 3 | 2 | 32 |
+| last720d | 2024-12-18 | 4 | 41 | 7 | 8 | 8 | 57 |
 
 ## 改进这些数据
 
@@ -62,4 +72,4 @@ decktape 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:29:01Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:06:31Z._
