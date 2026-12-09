@@ -24,16 +24,6 @@ Total: **162,967** lines of code across **41** files in the top 5 languages.
 | TypeScript | 854 | 65 | 123 | 8 |
 | Html | 698 | 7 | 6 | 5 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.5 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 2/24 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/astefanutti/decktape>
@@ -56,12 +46,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-09 | 1 | 12 | 5 | 0 | 1 | 11 |
-| 90d | 2026-09-09 | 1 | 12 | 5 | 0 | 1 | 13 |
-| last180d | 2026-06-11 | 1 | 14 | 5 | 0 | 2 | 15 |
-| 360d | 2025-12-13 | 3 | 23 | 7 | 3 | 2 | 32 |
-| last720d | 2024-12-18 | 4 | 41 | 7 | 8 | 8 | 57 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-10 | 1 | 10 | 5 | 0 | 1 | 11 |
+| 90d | 2026-09-10 | 1 | 12 | 5 | 0 | 1 | 13 |
+| last180d | 2026-06-12 | 1 | 14 | 5 | 0 | 2 | 15 |
+| 360d | 2025-12-14 | 3 | 23 | 7 | 3 | 2 | 32 |
+| last720d | 2024-12-19 | 4 | 41 | 7 | 8 | 8 | 57 |
 
 ## Improve this data
 
@@ -72,4 +62,4 @@ Install metadata for decktape lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:06:29Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:27:31Z._
