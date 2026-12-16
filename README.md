@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-16 | 1 | 8 | 4 | 0 | 1 | 2 |
-| 90d | 2026-09-16 | 1 | 12 | 6 | 0 | 1 | 13 |
-| last180d | 2026-06-18 | 1 | 14 | 6 | 0 | 1 | 15 |
-| 360d | 2025-12-20 | 3 | 23 | 8 | 3 | 2 | 32 |
-| last720d | 2024-12-25 | 4 | 41 | 8 | 8 | 8 | 57 |
+| 30d | 2026-11-16 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-17 | 1 | 5 | 4 | 0 | 1 | 2 |
+| 90d | 2026-09-17 | 1 | 12 | 6 | 0 | 1 | 13 |
+| last180d | 2026-06-19 | 1 | 14 | 6 | 0 | 1 | 15 |
+| 360d | 2025-12-21 | 3 | 23 | 8 | 3 | 2 | 32 |
+| last720d | 2024-12-26 | 4 | 41 | 8 | 8 | 8 | 57 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for decktape lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:08:10Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:47:58Z._
