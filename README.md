@@ -14,15 +14,15 @@ x install decktape
 
 ## Code insight
 
-Total: **162,984** lines of code across **42** files in the top 5 languages.
+Total: **163,029** lines of code across **43** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Css | 157,501 | 284 | 44,369 | 1 |
-| JavaScript | 2,209 | 371 | 418 | 24 |
+| JavaScript | 2,215 | 375 | 418 | 24 |
 | Json | 1,085 | 0 | 0 | 3 |
-| TypeScript | 868 | 65 | 125 | 9 |
-| Html | 698 | 7 | 6 | 5 |
+| TypeScript | 889 | 69 | 128 | 9 |
+| Html | 716 | 10 | 6 | 6 |
 
 ## OpenSSF Scorecard
 
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.17.0` (2026-10-19)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 132 · **Open PRs**: 12 · **Closed issues**: 206 · **Open issues**: 38 · **Commits**: 593
+- **Releases**: 37 · **Merged PRs**: 133 · **Open PRs**: 11 · **Closed issues**: 206 · **Open issues**: 38 · **Commits**: 594
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 1 | 2 | 0 | 1 | 1 |
-| last60d | 2026-10-20 | 0 | 3 | 5 | 0 | 1 | 3 |
-| 90d | 2026-09-20 | 1 | 13 | 7 | 0 | 1 | 14 |
-| last180d | 2026-06-22 | 1 | 15 | 7 | 0 | 1 | 16 |
-| 360d | 2025-12-24 | 3 | 24 | 9 | 3 | 2 | 33 |
-| last720d | 2024-12-29 | 4 | 42 | 9 | 8 | 8 | 58 |
+| 30d | 2026-11-20 | 0 | 2 | 1 | 0 | 1 | 2 |
+| last60d | 2026-10-21 | 0 | 2 | 4 | 0 | 1 | 2 |
+| 90d | 2026-09-21 | 1 | 14 | 6 | 0 | 1 | 15 |
+| last180d | 2026-06-23 | 1 | 16 | 6 | 0 | 1 | 17 |
+| 360d | 2025-12-25 | 3 | 25 | 8 | 3 | 2 | 34 |
+| last720d | 2024-12-30 | 4 | 43 | 8 | 8 | 8 | 59 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for decktape lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:08:41Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:54:11Z._
