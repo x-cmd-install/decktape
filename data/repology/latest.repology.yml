@@ -9,6 +9,17 @@
     - nixpkgs.xe7au@passmail.net
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: decktape
+  visiblename: decktape
+  version: 3.17.0
+  origversion: null
+  status: unique
+  summary: High-quality PDF exporter for HTML presentation frameworks
+  maintainers:
+    - nixpkgs.xe7au@passmail.net
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: decktape
   visiblename: decktape
