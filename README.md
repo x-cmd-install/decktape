@@ -14,14 +14,14 @@ x install decktape
 
 ## Code insight
 
-Total: **163,029** lines of code across **43** files in the top 5 languages.
+Total: **163,046** lines of code across **44** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Css | 157,501 | 284 | 44,369 | 1 |
-| JavaScript | 2,215 | 375 | 418 | 24 |
+| JavaScript | 2,216 | 375 | 419 | 24 |
 | Json | 1,085 | 0 | 0 | 3 |
-| TypeScript | 889 | 69 | 128 | 9 |
+| TypeScript | 905 | 69 | 132 | 10 |
 | Html | 716 | 10 | 6 | 6 |
 
 ## OpenSSF Scorecard
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.17.0` (2026-10-19)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
-- **Stars**: 2,442 · **Forks**: 198 · **Open issues**: 244 · **Contributors**: 35
+- **Stars**: 2,442 · **Forks**: 198 · **Open issues**: 244 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 133 · **Open PRs**: 13 · **Closed issues**: 206 · **Open issues**: 38 · **Commits**: 594
+- **Releases**: 37 · **Merged PRs**: 134 · **Open PRs**: 12 · **Closed issues**: 207 · **Open issues**: 37 · **Commits**: 595
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 2 | 4 | 0 | 1 | 2 |
-| last60d | 2026-10-30 | 0 | 2 | 4 | 0 | 1 | 2 |
-| 90d | 2026-09-30 | 1 | 14 | 8 | 0 | 1 | 15 |
-| last180d | 2026-07-02 | 1 | 16 | 8 | 0 | 1 | 17 |
-| 360d | 2026-01-03 | 3 | 25 | 10 | 3 | 2 | 34 |
-| last720d | 2025-01-08 | 4 | 43 | 10 | 8 | 8 | 59 |
+| 30d | 2026-11-30 | 0 | 3 | 3 | 0 | 1 | 3 |
+| last60d | 2026-10-31 | 0 | 3 | 3 | 0 | 1 | 3 |
+| 90d | 2026-10-01 | 1 | 15 | 7 | 0 | 1 | 16 |
+| last180d | 2026-07-03 | 1 | 17 | 7 | 0 | 1 | 18 |
+| 360d | 2026-01-04 | 3 | 26 | 9 | 3 | 2 | 35 |
+| last720d | 2025-01-09 | 4 | 44 | 9 | 8 | 8 | 60 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for decktape lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:58:54Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:08:40Z._
